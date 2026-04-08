@@ -1,0 +1,30 @@
+# Notion to Obsidian Migration Configuration
+# Copy this file to config.yaml and adjust as needed.
+
+# Path to Notion export (ZIP file or extracted folder)
+notion_export: "./notion_export.zip"
+
+# Path to output Obsidian vault (will be created if it doesn't exist)
+obsidian_vault: "./obsidian_vault"
+
+# Attachments subfolder inside the vault (for images and files)
+attachments_folder: "Attachments"
+
+# How to handle Notion databases:
+# "frontmatter"  → properties become YAML frontmatter in each note
+# "dataview"     → properties kept as inline Dataview fields (:: syntax)
+database_mode: "frontmatter"
+
+# Convert Notion callout blocks to Obsidian callout syntax
+convert_callouts: true
+
+# Tag handling: if a "Tags" or "tag" property exists in a database,
+# add them as Obsidian tags in the frontmatter
+convert_tags: true
+
+# Preserve Notion's folder hierarchy inside the vault
+preserve_hierarchy: true
+
+# Generate a migration report file inside the vault
+generate_report: true
+report_filename: "Migration Report.md"
